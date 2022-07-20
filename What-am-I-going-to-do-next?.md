@@ -1,0 +1,1 @@
+In the future, I would like to add more features to this website. For example, share the articles to friends or other social media, develop the mobile version for this application. 
