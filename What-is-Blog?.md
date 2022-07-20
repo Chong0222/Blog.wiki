@@ -1,0 +1,1 @@
+Blog is a website for you to post your thoughts or record your daily life. You can use it to write an article, add an image, edit the content or delete the content whenever you want.
